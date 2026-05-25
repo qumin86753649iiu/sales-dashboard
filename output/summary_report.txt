@@ -1,0 +1,39 @@
+=== Sales Dashboard Summary ===
+
+Data: 1200 rows loaded, 26 missing values filled
+Rows after cleaning: 1197
+Suspicious rows flagged: 12
+
+-- KPIs --
+  Total Revenue: 1,126,265.59
+  Total Cost: 796,809.19
+  Total Profit: 329,456.40
+  Profit Margin %: 29.25
+  Avg Order Value: 940.91
+  Total Orders: 1,197
+  Flagged Anomalies: 12
+
+-- Top Products --
+product
+Laptop Pro             751700.395
+27-Inch Monitor        217269.270
+Mechanical Keyboard     55765.915
+Webcam HD               38071.725
+USB-C Hub               26561.920
+Wireless Mouse          19930.110
+Desk Lamp               16966.260
+
+-- Region Breakdown --
+           revenue  orders
+region                    
+East    322389.105     296
+North   273149.335     317
+South   256518.905     286
+West    274208.250     298
+
+-- Rep Performance --
+sales_rep
+Diana      291480.040
+Bob        291416.340
+Charlie    274036.060
+Alice      269333.155
